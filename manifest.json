@@ -1,0 +1,10 @@
+{
+  "id": "ai-web-dock",
+  "name": "AI Web Dock",
+  "version": "0.1.0",
+  "minAppVersion": "1.7.2",
+  "description": "Chat with an OpenAI-compatible model and browse the web in a dock; phones get a resizable split view.",
+  "author": "Hoyin",
+  "authorUrl": "https://github.com/hoyin-law",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,44 @@
+{
+  "name": "obsidian-ai-web-dock",
+  "version": "0.1.0",
+  "description": "An Obsidian dock for OpenAI-compatible chat and a built-in web browser.",
+  "author": "Hoyin",
+  "homepage": "https://github.com/hoyin-law/obsidian-ai-web-dock#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hoyin-law/obsidian-ai-web-dock.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hoyin-law/obsidian-ai-web-dock/issues"
+  },
+  "private": true,
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc --noEmit && node esbuild.config.mjs production",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "check": "tsc --noEmit",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "obsidian",
+    "ai",
+    "browser",
+    "chat"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.25.5",
+    "eslint": "^9.39.4",
+    "eslint-plugin-obsidianmd": "^0.4.0",
+    "globals": "^17.6.0",
+    "jiti": "^2.6.1",
+    "obsidian": "latest",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.59.1"
+  }
+}

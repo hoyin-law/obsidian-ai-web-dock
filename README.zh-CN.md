@@ -51,12 +51,16 @@ AI Web Dock 是独立的社区插件，与 Obsidian 官方无关。
 
 ## 安装
 
-**社区目录状态：** 尚未上架，正在准备提交。
+**社区目录状态：** 已上架。可查看 [Obsidian 社区目录页面](https://community.obsidian.md/plugins/ai-web-dock)。
 
-在进入 Obsidian 社区目录之前，可以从 GitHub Release 手动安装：
+### 通过 Obsidian 安装
+
+在 Obsidian 中打开「设置 → 第三方插件 → 浏览」，搜索 **AI Web Dock** 并安装。也可以打开[社区目录页面](https://community.obsidian.md/plugins/ai-web-dock)点击 **Add to Obsidian**。如果客户端里的插件列表尚未同步到新条目，可以使用下面的手动安装方式。
+
+### 手动安装
 
 1. 打开 [最新 Release](https://github.com/hoyin-law/obsidian-ai-web-dock/releases/latest)。
-2. 下载发布资产（`main.js`、`manifest.json`、`styles.css`）或 Release 里附带的打包 zip。
+2. 下载 Release 里的三个资产：`main.js`、`manifest.json`、`styles.css`。
 3. 把文件放到你的仓库：
 
    ```text

@@ -46,12 +46,16 @@ An Obsidian community plugin that puts an OpenAI-compatible AI chat and a built-
 
 ## Installation
 
-**Community directory status:** not listed yet; submission is being prepared.
+**Community directory status:** listed. View the [Obsidian Community listing](https://community.obsidian.md/plugins/ai-web-dock).
 
-Until the plugin is listed in Obsidian's community directory, install it from the latest GitHub release:
+### Install from Obsidian
+
+In Obsidian, open **Settings → Community plugins → Browse**, search for **AI Web Dock**, and install it. You can also open the [community listing](https://community.obsidian.md/plugins/ai-web-dock) and choose **Add to Obsidian**. If the in-app browser has not picked up the new entry yet, use a manual installation below.
+
+### Manual installation
 
 1. Open the [latest release](https://github.com/hoyin-law/obsidian-ai-web-dock/releases/latest).
-2. Download the release assets (`main.js`, `manifest.json`, `styles.css`) or the packaged zip attached to the release.
+2. Download the release assets: `main.js`, `manifest.json`, and `styles.css`.
 3. Put them in your vault at:
 
    ```text
